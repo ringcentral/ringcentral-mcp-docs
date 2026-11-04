@@ -12,7 +12,7 @@ Real-world use cases powered by RingCentral's MCP servers. Browse by capability 
 <div class="rc-solutions-grid rc-solutions-grid--logohero">
 
   <a href="chatgpt/" class="rc-sol-card">
-    <img class="rc-sol__logo" src="../img/chatgpt-logo-mark.png" alt="ChatGPT logo">
+    <img class="rc-sol__logo" src="../img/chatgpt-logo-mark.png#only-light" alt="ChatGPT logo"><img class="rc-sol__logo" src="../img/chatgpt-logo-mark-dark.png#only-dark" alt="ChatGPT logo">
     <p class="rc-sol__desc">Plugins for using RingCentral with ChatGPT — install guides, and what OpenAI has to say about it.</p>
     <span class="rc-sol__link">View resources →</span>
     <div markdown="1" style="display: none;">
@@ -21,11 +21,20 @@ Real-world use cases powered by RingCentral's MCP servers. Browse by capability 
   </a>
 
   <a href="claude/" class="rc-sol-card">
-    <img class="rc-sol__logo" src="../assets/logo-claude.png" alt="Claude logo">
+    <img class="rc-sol__logo" src="../assets/logo-claude.png#only-light" alt="Claude logo"><img class="rc-sol__logo" src="../assets/logo-claude-dark.png#only-dark" alt="Claude logo">
     <p class="rc-sol__desc">Connectors and plugins for using RingCentral with Claude — setup guides and what's coming next.</p>
     <span class="rc-sol__link">View resources →</span>
     <div markdown="1" style="display: none;">
 [Claude Solutions](claude/)
+    </div>
+  </a>
+
+  <a href="grok/" class="rc-sol-card">
+    <img class="rc-sol__logo" src="../img/xai-logo-trimmed.png#only-light" alt="Grok logo"><img class="rc-sol__logo" src="../img/xai-logo-dark-trimmed.png#only-dark" alt="Grok logo">
+    <p class="rc-sol__desc">Connectors for using RingCentral with Grok — setup steps and prompts to try.</p>
+    <span class="rc-sol__link">View resources →</span>
+    <div markdown="1" style="display: none;">
+[Grok Solutions](grok/)
     </div>
   </a>
 

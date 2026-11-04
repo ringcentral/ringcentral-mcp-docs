@@ -1314,6 +1314,21 @@ body[data-page="home"] .md-content__inner {
 .rc-sol-card__badge + .rc-sol-card__badge {
   right: 62px;
 }
+/* Third badge (e.g. Grok alongside ChatGPT and Claude) */
+.rc-sol-card__badge + .rc-sol-card__badge + .rc-sol-card__badge {
+  right: 110px;
+}
+/* Grok mark: monochrome PNG/WebP drawn as a mask so it takes currentColor
+   and stays legible in both light and dark mode, like the inline ChatGPT SVG. */
+.rc-sol-card__badge--grok::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  display: block;
+  background-color: currentColor;
+  -webkit-mask: url("../img/grok-ai-icon.webp") center / contain no-repeat;
+          mask: url("../img/grok-ai-icon.webp") center / contain no-repeat;
+}
 
 
 /* ── SKILL LIBRARY — accent-bar minimal card variant ──
@@ -1367,11 +1382,11 @@ body[data-page="home"] .md-content__inner {
 
 /* ── AI PLATFORM LOGO CARDS — solutions landing top promo ──
    Applied via .rc-solutions-grid--logohero wrapper (solutions/index.md only).
-   Two-column, logo-forward cards pointing to the Claude/ChatGPT resource
+   Three-column, logo-forward cards pointing to the Claude/ChatGPT/Grok resource
    pages — the logo does the talking, so it's sized up and given more
    breathing room than the compact icon slot used elsewhere. */
 .rc-solutions-grid--logohero {
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   margin-bottom: 28px;
 }
 .rc-solutions-grid--logohero .rc-sol-card {
@@ -1767,7 +1782,7 @@ body[data-page="home"] .md-content__inner {
    ══════════════════════════════════════════════════════════════════════ */
 .md-typeset .rc-install-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
   margin: 1.5rem 0 2rem;
 }
@@ -2122,4 +2137,86 @@ body[data-page="home"] .md-content__inner {
 .rc-copy.rc-copy--copied {
   border-color: #2E9E4F;
   color: #2E9E4F;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   MOBILE NAV DRAWER — restore Material's stock drawer layout
+   The shared mkdocs-material-ringcentral stylesheet styles
+   ".md-sidebar--primary .md-nav__title / __link" unconditionally (not only
+   at the desktop breakpoint), so those compact sidebar rules leak into the
+   slide-out drawer: the title bar collapses to 11px text that collides with
+   the back arrow, and links lose their touch-friendly size. Below Material's
+   drawer breakpoint (76.25em) we put the drawer back to Material's metrics
+   and keep the brand colours.
+   ══════════════════════════════════════════════════════════════════════ */
+@media screen and (max-width: 76.1875em) {
+  .md-sidebar--primary .md-nav--primary .md-nav__title {
+    position: relative;
+    height: 5.6rem;
+    padding: 3rem 0.8rem 0.2rem 3.2rem;
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 2.4rem;
+    letter-spacing: normal;
+    text-align: left;
+    text-transform: none;
+    color: var(--md-default-fg-color--light);
+    background-color: var(--md-default-bg-color);
+    box-shadow: 0 0 0.05rem rgba(0, 0, 0, 0.1), 0 0.05rem 0 var(--md-default-fg-color--lightest);
+  }
+  /* Top-level title row: logo + site name, no back arrow */
+  .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] {
+    padding-left: 0.8rem;
+    font-size: 0.9rem;
+    color: var(--md-default-fg-color);
+  }
+  .md-sidebar--primary .md-nav--primary .md-nav__title .md-nav__button {
+    position: absolute;
+    top: 0.4rem;
+    left: 0.4rem;
+    margin: 0.2rem;
+    padding: 0.2rem;
+  }
+  /* Links: readable size and a comfortable tap target */
+  .md-sidebar--primary .md-nav--primary .md-nav__link {
+    font-size: 0.85rem;
+    padding: 0.7rem 0.8rem;
+    line-height: 1.4;
+  }
+  .md-sidebar--primary .md-nav--primary .md-nav__item .md-nav .md-nav__link {
+    font-size: 0.8rem;
+    padding: 0.6rem 0.8rem 0.6rem 1.4rem;
+  }
+  .md-sidebar--primary .md-nav--primary .md-nav__link--active {
+    padding-left: calc(0.8rem - 2px);
+  }
+  /* Section labels: keep small-caps look but give them room */
+  .md-sidebar--primary .md-nav--primary .md-nav__item--section > .md-nav__link {
+    padding: 1.1rem 0.8rem 0.3rem !important;
+  }
+}
+
+/* Close "X" for the mobile nav drawer (injected by javascripts/drawer-close.js) */
+.rc-drawer-close { display: none; }
+@media screen and (max-width: 76.1875em) {
+  .md-sidebar--primary .rc-drawer-close {
+    display: block;
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    z-index: 2;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: var(--md-default-fg-color--light);
+    -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>') center / 1.4rem no-repeat;
+            mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>') center / 1.4rem no-repeat;
+  }
+  .md-sidebar--primary .rc-drawer-close:hover { background-color: var(--md-accent-fg-color, #FF8800); }
+  /* Keep the top-level logo clear of the close button */
+  .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] { padding-right: 3.4rem; }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] .md-logo { max-width: 100%; }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] .md-logo img { width: 8.5rem; max-width: 100%; height: auto; }
 }

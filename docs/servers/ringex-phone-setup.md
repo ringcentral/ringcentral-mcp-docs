@@ -1,6 +1,6 @@
 ---
 title: RingEX Phone Setup
-description: Connect the RingEX Phone MCP server to ChatGPT, Claude, or Codex.
+description: Connect the RingEX Phone MCP server to ChatGPT, Claude, Codex, or Grok.
 ---
 
 # RingEX Phone Setup
@@ -16,16 +16,25 @@ The fastest way to connect RingEX Phone is an official plugin — it handles ser
 <div class="rc-install-grid">
 
 <div class="rc-install-card">
-<span class="rc-install-card__logo-wrap rc-install-card__logo-wrap--transparent"><img src="../../assets/logo-claude.png" alt="Claude" class="rc-install-card__logo rc-install-card__logo--even"></span>
+<span class="rc-install-card__logo-wrap rc-install-card__logo-wrap--transparent"><img src="../../assets/logo-claude.png#only-light" alt="Claude" class="rc-install-card__logo rc-install-card__logo--even"><img src="../../assets/logo-claude-dark.png#only-dark" alt="Claude" class="rc-install-card__logo rc-install-card__logo--even"></span>
 <p class="rc-install-card__desc">A dedicated Claude plugin for RingEX Phone is on the way.</p>
 <span class="rc-install-card__cta rc-install-card__cta--disabled">Coming soon</span>
 </div>
 
 <div class="rc-install-card">
-<span class="rc-install-card__logo-wrap rc-install-card__logo-wrap--transparent"><img src="../../img/chatgpt-logo-mark.png" alt="ChatGPT" class="rc-install-card__logo rc-install-card__logo--even"></span>
+<span class="rc-install-card__logo-wrap rc-install-card__logo-wrap--transparent"><img src="../../img/chatgpt-logo-mark.png#only-light" alt="ChatGPT" class="rc-install-card__logo rc-install-card__logo--even"><img src="../../img/chatgpt-logo-mark-dark.png#only-dark" alt="ChatGPT" class="rc-install-card__logo rc-install-card__logo--even"></span>
 <p class="rc-install-card__desc">Install the official RingCentral Phone plugin — no manual setup required.</p>
 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6a5163accce48191ab3fac53d63cb197?q=ringcentral" class="rc-install-card__cta rc-install-card__cta--primary" target="_blank" rel="noopener">Install plugin →<div markdown="1" style="display: none;">
 [RingEX Phone ChatGPT Plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a5163accce48191ab3fac53d63cb197?q=ringcentral)
+</div></a>
+</div>
+
+<div class="rc-install-card">
+<span class="rc-install-card__logo-wrap"><img src="../../img/xai-logo-trimmed.png" alt="Grok" class="rc-install-card__logo"></span>
+<p class="rc-install-card__name">Grok</p>
+<p class="rc-install-card__desc">Add the RingCentral Phone connector from Grok's connector gallery.</p>
+<a href="#tab-Grok" class="rc-install-card__cta rc-install-card__cta--primary">Add connector →<div markdown="1" style="display: none;">
+[RingEX Phone Grok](ringex-phone-setup/#tab-Grok)
 </div></a>
 </div>
 
@@ -77,6 +86,21 @@ No plugin for your client, or you'd rather add the server directly? Follow the s
 
     4. Save, then authenticate with your RingCentral account in the browser window that opens.
     5. Codex has no connector picker — mention "RingCentral" explicitly in your prompt, e.g. "Using RingCentral, show me my call logs from today."
+
+=== "Grok"
+
+    Grok doesn't take a server URL. Instead, RingCentral connectors are added from Grok's connector gallery, so there's nothing to copy or paste.
+
+    1. Sign in at [grok.com](https://grok.com), go to [grok.com/connectors](https://grok.com/connectors), and search for **RingCentral**. Under **Productivity**, click **Add** next to **RingCentral Phone**.
+    2. Review the connector card and its permissions (Grok notes that third-party connectors aren't built or maintained by xAI), then click **Connect**.
+    3. Sign in to RingCentral if asked. On the Access Request page ("MCP_Phone is requesting access to RingCentral"), review the list and click **Authorize**.
+    4. Return to [grok.com/connectors](https://grok.com/connectors) and search for RingCentral. **RingCentral Phone** should show **Added** under **Connected**.
+    5. Open a new chat in Grok. Verify: ask "Show me my call logs from the past seven days."
+
+    !!! note "Preview"
+        The RingCentral connectors in Grok are in preview, so available tools and behavior may change. If your organization manages your Grok account, it may limit which connectors you can add — ask your admin if you can't find RingCentral.
+
+    If Grok doesn't use RingCentral for your question, name it in your prompt, e.g. "Using RingCentral Phone, show me my call logs from the past seven days."
 
 ---
 

@@ -6,7 +6,7 @@ description: RingCentral resource center for ChatGPT — plugins, quotes, and se
 # ChatGPT solutions for RingCentral
 
 <p align="center">
-  <img src="../../img/chatgpt-logo-png-transparent.png" alt="ChatGPT logo" style="height:56px;width:auto;margin:1.5rem 0 2rem;">
+  <img src="../../img/chatgpt-logo-png-transparent.png#only-light" alt="ChatGPT logo" style="height:56px;width:auto;margin:1.5rem 0 2rem;"><img src="../../img/chatgpt-logo-png-transparent-dark.png#only-dark" alt="ChatGPT logo" style="height:56px;width:auto;margin:1.5rem 0 2rem;">
 </p>
 
 This page is the resource center for using RingCentral with ChatGPT — available plugins, what's coming next, and what OpenAI has to say about it.

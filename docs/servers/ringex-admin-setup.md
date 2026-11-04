@@ -1,6 +1,6 @@
 ---
 title: RingEX Admin Setup
-description: Connect the RingEX Admin MCP server to ChatGPT, Claude, or Codex.
+description: Connect the RingEX Admin MCP server to ChatGPT, Claude, Codex, or Grok.
 ---
 
 # RingEX Admin Setup
@@ -42,6 +42,16 @@ description: Connect the RingEX Admin MCP server to ChatGPT, Claude, or Codex.
     3. Click **Save**, then select **Restart** so Codex picks up the new server.
     4. Authenticate with your RingCentral account in the browser window that opens.
     5. Codex has no connector picker — mention "RingCentral" explicitly in your prompt, e.g. "Using RingCentral, list the first few users in my account."
+
+=== "Grok"
+
+    Grok adds RingCentral connectors from its connector gallery, and RingEX Admin isn't in the gallery yet. Add it manually as a custom connector instead.
+
+    1. Open [Grok](https://grok.com).
+    2. Click **Plugins** above your username.
+    3. Click **New connector**.
+    4. Select **Custom Connector**.
+    5. Enter the Server URL above as the MCP server URL, and a name (e.g. `RingEX Admin`).
 
 ---
 

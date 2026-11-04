@@ -15,7 +15,7 @@ Get unstuck fast. Check the common questions below, ask the community, or reach 
 
   <a href="../solutions/claude/" class="rc-support-mini-card">
     <div class="rc-support-mini-card__top">
-      <img src="../assets/logo-claude.png" alt="Claude logo">
+      <img src="../assets/logo-claude.png#only-light" alt="Claude logo"><img src="../assets/logo-claude-dark.png#only-dark" alt="Claude logo">
       <span>Get started →</span>
     </div>
     <p>Access Claude connectors, plugins, and setup guides.</p>
@@ -26,7 +26,7 @@ Get unstuck fast. Check the common questions below, ask the community, or reach 
 
   <a href="../solutions/chatgpt/" class="rc-support-mini-card">
     <div class="rc-support-mini-card__top">
-      <img src="../img/chatgpt-logo-png-transparent.png" alt="ChatGPT logo">
+      <img src="../img/chatgpt-logo-png-transparent.png#only-light" alt="ChatGPT logo"><img src="../img/chatgpt-logo-png-transparent-dark.png#only-dark" alt="ChatGPT logo">
       <span>Get started →</span>
     </div>
     <p>Access ChatGPT plugins and setup guides.</p>
@@ -35,12 +35,23 @@ Get unstuck fast. Check the common questions below, ask the community, or reach 
     </div>
   </a>
 
+  <a href="../solutions/grok/" class="rc-support-mini-card">
+    <div class="rc-support-mini-card__top">
+      <img src="../img/xai-logo-trimmed.png#only-light" alt="Grok logo" class="rc-support-mini-card__logo--grok"><img src="../img/xai-logo-dark-trimmed.png#only-dark" alt="Grok logo" class="rc-support-mini-card__logo--grok">
+      <span>Get started →</span>
+    </div>
+    <p>Add the RingCentral connectors to Grok.</p>
+    <div markdown="1" style="display: none;">
+[Grok Solutions](../solutions/grok/)
+    </div>
+  </a>
+
 </div>
 
 <style>
 .rc-support-mini-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin: 1rem 0 1.75rem;
   width: 100%;
@@ -53,10 +64,16 @@ Get unstuck fast. Check the common questions below, ask the community, or reach 
   text-decoration: none;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
-.rc-support-mini-card:hover,
-.rc-support-mini-card:hover * {
+.rc-support-mini-card:hover {
   border-color: var(--md-primary-fg-color, #FF8800);
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+/* Material's ".md-typeset a:hover" underline is drawn by the anchor and
+   propagates to every child, so it has to be removed on the anchor itself
+   with higher specificity — resetting the children has no effect. */
+.md-typeset .rc-support-mini-card,
+.md-typeset .rc-support-mini-card:hover,
+.md-typeset .rc-support-mini-card:focus {
   text-decoration: none;
 }
 .rc-support-mini-card__top {
@@ -67,9 +84,19 @@ Get unstuck fast. Check the common questions below, ask the community, or reach 
   margin-bottom: 6px;
 }
 .rc-support-mini-card__top img {
-  height: 18px;
+  height: 19.8px;
   width: auto;
   object-fit: contain;
+}
+/* ChatGPT and Grok wordmarks read smaller than Claude's at the same height */
+.rc-support-mini-card__top img[alt^="Claude"] {
+  height: 22.9px;
+}
+.rc-support-mini-card__top img[alt^="Grok"] {
+  height: 25.2px;
+}
+.rc-support-mini-card__top img[alt^="ChatGPT"] {
+  height: 26.4px;
 }
 .rc-support-mini-card__top span {
   font-size: 12px;
@@ -82,6 +109,9 @@ Get unstuck fast. Check the common questions below, ask the community, or reach 
   font-size: 12.5px;
   line-height: 1.4;
   color: var(--md-default-fg-color--light, #666);
+}
+@media (max-width: 640px) {
+  .rc-support-mini-grid { grid-template-columns: 1fr; }
 }
 </style>
 

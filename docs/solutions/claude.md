@@ -6,7 +6,7 @@ description: RingCentral resource center for Claude — connectors, plugins, and
 # Claude solutions for RingCentral
 
 <p align="center">
-  <img src="../../assets/logo-claude.png" alt="Claude logo" style="height:56px;width:auto;margin:1.5rem 0 2rem;">
+  <img src="../../assets/logo-claude.png#only-light" alt="Claude logo" style="height:56px;width:auto;margin:1.5rem 0 2rem;"><img src="../../assets/logo-claude-dark.png#only-dark" alt="Claude logo" style="height:56px;width:auto;margin:1.5rem 0 2rem;">
 </p>
 
 This page is the resource center for using RingCentral with Claude — every connector and plugin available today, what's coming next, and how to install them.

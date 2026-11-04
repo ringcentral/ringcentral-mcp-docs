@@ -1,6 +1,6 @@
 ---
 title: App Connect Setup
-description: Connect the App Connect MCP server to ChatGPT, Claude, or Codex, and link your CRM.
+description: Connect the App Connect MCP server to ChatGPT, Claude, Codex, or Grok, and link your CRM.
 ---
 
 # App Connect Setup
@@ -65,6 +65,16 @@ The App Connect server remembers the CRM session tied to your RingCentral identi
     3. Click **Save**, then select **Restart** so Codex picks up the new server.
     4. Authenticate with your RingCentral account in the browser window that opens. This only establishes your RingCentral identity — see [Connect your CRM](#connect-your-crm-via-the-chrome-extension) below to link a CRM.
     5. Codex has no connector picker — mention "RingCentral" explicitly in your prompt, e.g. "Using RingCentral, check my session status."
+
+=== "Grok"
+
+    Grok adds RingCentral connectors from its connector gallery, and App Connect isn't in the gallery yet. Add it manually as a custom connector instead.
+
+    1. Open [Grok](https://grok.com).
+    2. Click **Plugins** above your username.
+    3. Click **New connector**.
+    4. Select **Custom Connector**.
+    5. Enter the Server URL above as the MCP server URL, and a name (e.g. `RingCentral App Connect`).
 
 ---
 

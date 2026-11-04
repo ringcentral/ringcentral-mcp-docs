@@ -62,6 +62,7 @@ extra_css:
 extra_javascript:
   - javascripts/tab-deeplink.js
   - javascripts/rc-copy.js
+  - javascripts/drawer-close.js
 
 extra:
   social:
@@ -114,6 +115,7 @@ nav:
         - Overview: solutions/claude.md
         - Claude for Small Business: solutions/claude-small-business.md
       - ChatGPT: solutions/chatgpt.md
+      - Grok: solutions/grok.md
   - Skill Library:
     - Overview: skills/index.md
     - Call Follow-Up Email: skills/call-followup-email.md
