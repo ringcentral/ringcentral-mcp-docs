@@ -58,7 +58,7 @@ Connect each connector once. It takes about 10 minutes.
 5. On the Access Request page ("MCP_Phone is requesting access to RingCentral"), review the list and click **Authorize**.
 6. Return to [grok.com/connectors](https://grok.com/connectors) and search for RingCentral. Both connectors should show **Added** under **Connected**.
 
-For step-by-step instructions per server, see the **Grok** tab in the [RingEX Phone setup](../servers/ringex-phone-setup.md#tab-Grok) and [RingEX Chat setup](../servers/ringex-chat-setup.md#tab-Grok) guides.
+For step-by-step instructions per server, see the **Grok** tab in the <a href="../../servers/ringex-phone-setup/#tab-Grok">RingEX Phone setup</a> and <a href="../../servers/ringex-chat-setup/#tab-Grok">RingEX Chat setup</a> guides.
 
 ### What you're allowing
 
