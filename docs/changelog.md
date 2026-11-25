@@ -6,6 +6,9 @@ All notable changes to RingCentral MCP servers are documented here.
 
 ## [Unreleased]
 
+### RingEX Phone — Added
+- The RingCentral Phone connector is now available in the [Claude directory](https://claude.ai/directory/ringcentral-phone). Add it to Claude.ai or Claude Desktop and authorize with RingCentral. See the [RingEX Phone setup guide](servers/ringex-phone-setup.md).
+
 ### All RingEX servers — Removed
 - `about_ringcentral_mcp_tools` has been removed from RingEX Phone, Chat, Meetings, and Admin. Call `tools/list` to enumerate the tools and schemas a server exposes.
 - Tool counts are now 11 (Phone), 8 (Chat), 7 (Meetings), and 31 (Admin).

@@ -39,15 +39,15 @@ This page is the resource center for using RingCentral with Claude — every con
     </div>
   </a>
 
-  <div class="rc-sol-card rc-sol-card--disabled">
+  <a href="https://claude.ai/directory/ringcentral-phone" class="rc-sol-card" target="_blank" rel="noopener">
     <span class="rc-sol__icon"><i class="fa-solid fa-phone"></i></span>
     <div class="rc-sol__title">RingCentral Phone connector</div>
-    <p class="rc-sol__desc">Call logs, AI call notes, SMS, fax, and voicemail — directly inside Claude.</p>
-    <span class="rc-sol__link rc-sol__link--disabled">Coming soon</span>
-    <a href="../../servers/ringex-phone-setup/#tab-Claude" class="rc-sol__link">Install the connector manually →<div markdown="1" style="display: none;">
-[RingEx Phone Setup](../../servers/ringex-phone-setup/#tab-Claude)
-</div></a>
-  </div>
+    <p class="rc-sol__desc">Call logs, AI call notes, SMS, fax, and voicemail, directly inside Claude.</p>
+    <span class="rc-sol__link">Set up →</span>
+    <div markdown="1" style="display: none;">
+[Claude Phone Connector](https://claude.ai/directory/ringcentral-phone)
+    </div>
+  </a>
 
   <div class="rc-sol-card">
     <span class="rc-sol__icon"><i class="fa-solid fa-puzzle-piece"></i></span>
@@ -88,6 +88,6 @@ Once you have a plugin's `.zip` file, install it directly in Claude:
 ## More resources
 
 - [RingEX Chat setup guide](../servers/ringex-chat-setup.md) — full walkthrough for adding the Chat connector to Claude.ai or Claude Desktop.
-- [RingEX Phone setup guide](../servers/ringex-phone-setup.md) — server details for when the Phone connector ships.
+- [RingEX Phone setup guide](../servers/ringex-phone-setup.md) — full walkthrough for adding the Phone connector to Claude.ai or Claude Desktop.
 - [App Connect setup guide](../servers/app-connect-setup.md) — connect the App Connect MCP server and link your CRM.
 - [Solutions overview](index.md) — browse all use cases powered by RingCentral's MCP servers.

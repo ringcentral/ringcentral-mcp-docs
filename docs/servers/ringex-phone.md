@@ -19,6 +19,8 @@ See the [Changelog](../changelog.md) for what's changed across versions.
 
 ## Connecting
 
+**Claude users:** add the [RingCentral Phone connector](https://claude.ai/directory/ringcentral-phone) from the Claude directory and authorize with RingCentral. No manual server setup needed.
+
 **ChatGPT users:** the fastest way to get started is the official [RingCentral Phone plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a5163accce48191ab3fac53d63cb197?q=ringcentral) — install it and authorize with RingCentral, no manual server setup needed.
 
 See the [RingEX Phone Setup guide](ringex-phone-setup.md) for step-by-step instructions for Claude, ChatGPT, and Codex (including how to side-load the server manually if you can't use the plugin).

@@ -11,14 +11,16 @@ description: Connect the RingEX Phone MCP server to ChatGPT, Claude, Codex, or G
 
 ## Install the plugin
 
-The fastest way to connect RingEX Phone is an official plugin — it handles server configuration for you, so there's nothing to side-load manually.
+The fastest way to connect RingEX Phone is an official plugin or connector. It handles server configuration for you, so there's nothing to side-load manually.
 
 <div class="rc-install-grid">
 
 <div class="rc-install-card">
 <span class="rc-install-card__logo-wrap rc-install-card__logo-wrap--transparent"><img src="../../assets/logo-claude.png#only-light" alt="Claude" class="rc-install-card__logo rc-install-card__logo--even"><img src="../../assets/logo-claude-dark.png#only-dark" alt="Claude" class="rc-install-card__logo rc-install-card__logo--even"></span>
-<p class="rc-install-card__desc">A dedicated Claude plugin for RingEX Phone is on the way.</p>
-<span class="rc-install-card__cta rc-install-card__cta--disabled">Coming soon</span>
+<p class="rc-install-card__desc">Add the RingCentral Phone connector to Claude.ai or Claude Desktop.</p>
+<a href="https://claude.ai/directory/ringcentral-phone" class="rc-install-card__cta rc-install-card__cta--primary" target="_blank" rel="noopener">Add connector →<div markdown="1" style="display: none;">
+[RingEX Phone Claude Connector](https://claude.ai/directory/ringcentral-phone)
+</div></a>
 </div>
 
 <div class="rc-install-card">

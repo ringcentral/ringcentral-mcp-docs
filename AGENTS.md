@@ -195,3 +195,7 @@ If a skill update creates conflicts or inconsistencies:
 2. Decide which repository is the source of truth for that skill
 3. Update the other repository to match
 4. Add a note in this file if it becomes a recurring issue
+
+## Agent working files
+
+Drafts, mockups, and process docs that are not part of the published site live in `agent_artifacts/`. See `agent_artifacts/INDEX.md` for the list and `agent_artifacts/site-editing-process-v1.md` for how Claude and a designer edit this site together.
