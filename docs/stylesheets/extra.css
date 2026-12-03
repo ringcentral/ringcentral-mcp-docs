@@ -1345,7 +1345,9 @@ body[data-page="home"] .md-content__inner {
   display: none;
 }
 .rc-sol-card--phone::before,
-.rc-sol-card--chat::before {
+.rc-sol-card--chat::before,
+.rc-sol-card--ace::before,
+.rc-sol-card--meetings::before {
   content: "";
   position: absolute;
   left: 0;
@@ -1355,6 +1357,8 @@ body[data-page="home"] .md-content__inner {
 }
 .rc-sol-card--phone::before { background: #D85A30; }
 .rc-sol-card--chat::before  { background: #D4537E; }
+.rc-sol-card--ace::before   { background: #0E8F9C; }
+.rc-sol-card--meetings::before { background: #6B5BD2; }
 
 /* ── SOLUTIONS LANDING — editorial watermark-number card variant ──
    Applied via .rc-solutions-grid--editorial wrapper (solutions/index.md only).
@@ -2219,4 +2223,52 @@ body[data-page="home"] .md-content__inner {
   .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] { padding-right: 3.4rem; }
   .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] .md-logo { max-width: 100%; }
   .md-sidebar--primary .md-nav--primary > .md-nav__title[for="__drawer"] .md-logo img { width: 8.5rem; max-width: 100%; height: auto; }
+}
+
+
+/* ── SKILL LIBRARY — product filter chips (built by javascripts/skill-filter.js) ── */
+.rc-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+.rc-filter__label {
+  margin-right: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color--light);
+}
+.rc-filter__chip {
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  color: var(--md-default-fg-color);
+  background: transparent;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.rc-filter__chip:hover {
+  border-color: var(--md-default-fg-color--light);
+}
+.rc-filter__chip:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+.rc-filter__chip[aria-pressed="true"] {
+  color: var(--md-default-bg-color);
+  background: var(--md-default-fg-color);
+  border-color: var(--md-default-fg-color);
+}
+.rc-filter__status {
+  margin-left: 4px;
+  font-size: 0.8rem;
+  color: var(--md-default-fg-color--light);
+}
+.rc-solutions-grid .rc-sol-card[hidden] {
+  display: none;
 }

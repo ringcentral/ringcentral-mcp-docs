@@ -6,6 +6,13 @@ All notable changes to RingCentral MCP servers are documented here.
 
 ## [Unreleased]
 
+### RingCentral ACE — Added (Experimental)
+- New experimental server published at `https://mcp.ace.ringcentral.com/mcp`, covering RingCentral AI Conversation Expert (ACE). It uses Streamable HTTP transport and RingCentral sign-in (OAuth). See the [RingCentral ACE server docs](servers/ace.md).
+- 5 read-only tools: `resolve_entities`, `search_interactions`, `aggregate_interactions`, `search_admin_settings`, and `search_development_plans`. See the [RingCentral ACE tools reference](tools/ace.md).
+- Connect ACE to ChatGPT, Claude, Codex, or Grok as a custom connector. See the [RingCentral ACE setup guide](servers/ace-setup.md).
+- Six ACE skills are available in the [Skill Library](skills/index.md): Getting Started, Conversation Briefs, Business Insights, Team Performance and Coaching, Voice of Customer, and Competitive and Retention Insights. They aren't in a store listing yet, so you add them by hand from GitHub.
+- **Experimental:** the endpoint, tool names, and input schemas may change, or the server may be withdrawn, without the 14-day notice described in the deprecation policy below.
+
 ### RingEX Phone — Added
 - The RingCentral Phone connector is now available in the [Claude directory](https://claude.ai/directory/ringcentral-phone). Add it to Claude.ai or Claude Desktop and authorize with RingCentral. See the [RingEX Phone setup guide](servers/ringex-phone-setup.md).
 

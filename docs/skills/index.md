@@ -7,7 +7,7 @@ hide:
 
 # Skill Library
 
-Ready-to-use skills that give AI assistants structured workflows for common RingCentral tasks. Each skill defines trigger phrases, a tool-call workflow, and an output format — drop it into your AI platform's skill or plugin system to enable the workflow out of the box.
+Ready-to-use skills that give AI assistants structured workflows for common RingCentral tasks. Each skill defines trigger phrases, a tool-call workflow, and an output format — drop it into your AI platform's skill or plugin system to enable the workflow out of the box. The six RingCentral ACE skills are the exception. They rely on shared reference files, so you copy their folders from GitHub instead of downloading one file.
 
 ??? info "Learn how to install a skill"
     Every skill below is a single portable `SKILL.md` file. Use the **Download SKILL.md** button on a skill's page to save it, then load it into your AI platform of choice:
@@ -257,9 +257,135 @@ Ready-to-use skills that give AI assistants structured workflows for common Ring
     </div>
   </a>
 
+  <a href="meeting-recap/" class="rc-sol-card rc-sol-card--meetings">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+    </span>
+    <div class="rc-sol__num">17</div>
+    <div class="rc-sol__title">Meeting Recap</div>
+    <span class="rc-sol__meta">Server: RingEX Meetings</span>
+    <p class="rc-sol__desc">Recap a past meeting from its summary, transcript, or chat, and fetch its recording when you ask.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Meeting Recap](meeting-recap/)
+    </div>
+  </a>
+
+  <a href="meeting-history/" class="rc-sol-card rc-sol-card--meetings">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+    </span>
+    <div class="rc-sol__num">18</div>
+    <div class="rc-sol__title">Meeting History</div>
+    <span class="rc-sol__meta">Server: RingEX Meetings</span>
+    <p class="rc-sol__desc">Search past meetings by date, topic, or whether they have a recording or notes, and see which artifacts each has.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Meeting History](meeting-history/)
+    </div>
+  </a>
+
+  <a href="manage-meeting-spaces/" class="rc-sol-card rc-sol-card--meetings">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19V4h-4V3H5v16H3v2h12V6h2v15h4v-2h-2zm-6 0H7V5h6v14zm-2-8h2v2h-2z"/></svg>
+    </span>
+    <div class="rc-sol__num">19</div>
+    <div class="rc-sol__title">Manage Meeting Spaces</div>
+    <span class="rc-sol__meta">Server: RingEX Meetings</span>
+    <p class="rc-sol__desc">Create a reusable meeting space and get its join link, or delete one you own after a preview and confirm step.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Manage Meeting Spaces](manage-meeting-spaces/)
+    </div>
+  </a>
+
+  <a href="ace-getting-started/" class="rc-sol-card rc-sol-card--ace">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 10.9c-.61 0-1.1.49-1.1 1.1s.49 1.1 1.1 1.1c.61 0 1.1-.49 1.1-1.1s-.49-1.1-1.1-1.1zM12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm2.19 12.19L6 18l3.81-8.19L18 6l-3.81 8.19z"/></svg>
+    </span>
+    <div class="rc-sol__num">20</div>
+    <div class="rc-sol__title">Getting Started</div>
+    <span class="rc-sol__meta">Server: RingCentral ACE</span>
+    <p class="rc-sol__desc">Discover the trackers, scorecards, call categories, teams, and signal topics your organization has in ACE, and get questions to try first.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Getting Started](ace-getting-started/)
+    </div>
+  </a>
+
+  <a href="ace-conversation-briefs/" class="rc-sol-card rc-sol-card--ace">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+    </span>
+    <div class="rc-sol__num">21</div>
+    <div class="rc-sol__title">Conversation Briefs</div>
+    <span class="rc-sol__meta">Server: RingCentral ACE</span>
+    <p class="rc-sol__desc">Prepare for a customer call, recap finished calls with next steps and sentiment, and find the calls behind a claim.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Conversation Briefs](ace-conversation-briefs/)
+    </div>
+  </a>
+
+  <a href="ace-business-insights/" class="rc-sol-card rc-sol-card--ace">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></svg>
+    </span>
+    <div class="rc-sol__num">22</div>
+    <div class="rc-sol__title">Business Insights</div>
+    <span class="rc-sol__meta">Server: RingCentral ACE</span>
+    <p class="rc-sol__desc">Track call volume, duration, queues, dispositions, categories, tracked topics, and follow-up completion over time.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Business Insights](ace-business-insights/)
+    </div>
+  </a>
+
+  <a href="ace-team-performance/" class="rc-sol-card rc-sol-card--ace">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg>
+    </span>
+    <div class="rc-sol__num">23</div>
+    <div class="rc-sol__title">Team Performance and Coaching</div>
+    <span class="rc-sol__meta">Server: RingCentral ACE</span>
+    <p class="rc-sol__desc">Compare and rank agents or teams, and build coaching reviews from QA scores, talk behavior, example calls, and development plans.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Team Performance and Coaching](ace-team-performance/)
+    </div>
+  </a>
+
+  <a href="ace-voice-of-customer/" class="rc-sol-card rc-sol-card--ace">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-10c.83 0 1.5-.67 1.5-1.5S16.33 7 15.5 7 14 7.67 14 8.5s.67 1.5 1.5 1.5zm-7 0C9.33 10 10 9.33 10 8.5S9.33 7 8.5 7 7 7.67 7 8.5 7.67 10 8.5 10zm3.5 7.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/></svg>
+    </span>
+    <div class="rc-sol__num">24</div>
+    <div class="rc-sol__title">Voice of Customer</div>
+    <span class="rc-sol__meta">Server: RingCentral ACE</span>
+    <p class="rc-sol__desc">Analyze CSAT, sentiment, satisfaction drivers, first-contact resolution, and recurring customer complaints.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Voice of Customer](ace-voice-of-customer/)
+    </div>
+  </a>
+
+  <a href="ace-deals-intelligence/" class="rc-sol-card rc-sol-card--ace">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6z"/></svg>
+    </span>
+    <div class="rc-sol__num">25</div>
+    <div class="rc-sol__title">Competitive and Retention Insights</div>
+    <span class="rc-sol__meta">Server: RingCentral ACE</span>
+    <p class="rc-sol__desc">Spot competitor mentions, churn and retention risk, responses to offers, appointment outcomes, and customers who have gone quiet.</p>
+    <span class="rc-sol__link">View skill →</span>
+    <div markdown="1" style="display: none;">
+[Competitive and Retention Insights](ace-deals-intelligence/)
+    </div>
+  </a>
+
 </div>
 
 ---
 
 !!! tip "Using a skill"
-    Each skill page includes the full `SKILL.md` source, pulled directly from the skill's source file. Copy it as-is into your AI platform's skill system, or adapt the tool names to match the MCP server you've connected.
+    Each skill page includes the full `SKILL.md` source, pulled directly from the skill's source file. Copy it as-is into your AI platform's skill system, or adapt the tool names to match the MCP server you've connected. The RingCentral ACE skills link to their GitHub folders instead, because they aren't in a store listing yet.

@@ -63,6 +63,7 @@ extra_javascript:
   - javascripts/tab-deeplink.js
   - javascripts/rc-copy.js
   - javascripts/drawer-close.js
+  - javascripts/skill-filter.js
 
 extra:
   social:
@@ -118,21 +119,30 @@ nav:
       - Grok: solutions/grok.md
   - Skill Library:
     - Overview: skills/index.md
+    - Business Insights: skills/ace-business-insights.md
     - Call Follow-Up Email: skills/call-followup-email.md
     - Call Recap: skills/call-recap.md
     - Colleague Lookup: skills/colleague-lookup.md
     - Communications Brief: skills/communications-brief.md
+    - Competitive and Retention Insights: skills/ace-deals-intelligence.md
+    - Conversation Briefs: skills/ace-conversation-briefs.md
     - Fax Inbox: skills/fax-inbox.md
+    - Getting Started: skills/ace-getting-started.md
     - Manage Adaptive Cards: skills/manage-adaptive-cards.md
     - Manage Events: skills/manage-events.md
+    - Manage Meeting Spaces: skills/manage-meeting-spaces.md
     - Manage Notes: skills/manage-notes.md
     - Manage Tasks: skills/manage-tasks.md
     - Manage Teams: skills/manage-teams.md
     - Manage Webhooks: skills/manage-webhooks.md
+    - Meeting History: skills/meeting-history.md
+    - Meeting Recap: skills/meeting-recap.md
     - Post to Chat: skills/post-to-chat.md
     - Read Team Chat: skills/read-team-chat.md
     - Send SMS: skills/send-sms.md
     - SMS Inbox: skills/sms-inbox.md
+    - Team Performance and Coaching: skills/ace-team-performance.md
+    - Voice of Customer: skills/ace-voice-of-customer.md
     - Voicemail Inbox: skills/voicemail-inbox.md
   - Servers:
     - Overview: servers/index.md
@@ -157,4 +167,8 @@ nav:
       - Overview: servers/app-connect.md
       - Setup: servers/app-connect-setup.md
       - Tools: tools/app-connect.md
+    - RingCentral ACE:
+      - Overview: servers/ace.md
+      - Setup: servers/ace-setup.md
+      - Tools: tools/ace.md
   - Support: support.md

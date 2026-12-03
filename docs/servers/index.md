@@ -7,7 +7,7 @@ hide:
 
 # Servers
 
-RingCentral currently publishes five active MCP servers. All implement the [Model Context Protocol](https://modelcontextprotocol.io) specification and are reachable over HTTPS using Server-Sent Events (SSE) transport.
+RingCentral currently publishes six active MCP servers. All implement the [Model Context Protocol](https://modelcontextprotocol.io) specification and are reachable over HTTPS. The RingEX and App Connect servers use Server-Sent Events (SSE) transport. RingCentral ACE uses Streamable HTTP.
 
 <div class="rc-solutions-grid">
 
@@ -94,6 +94,19 @@ RingCentral currently publishes five active MCP servers. All implement the [Mode
     </div>
   </a>
 
+  <a href="ace/" class="rc-sol-card">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></svg>
+    </span>
+    <div class="rc-sol__num">06</div>
+    <div class="rc-sol__title">RingCentral ACE</div>
+    <p class="rc-sol__desc">Read-only insights from analyzed calls and meetings: QA scores, CSAT, sentiment, trackers, and coaching.</p>
+    <span class="rc-sol__link">View server →</span>
+    <div markdown="1" style="display: none;">
+[RingCentral ACE](ace/)
+    </div>
+  </a>
+
 </div>
 
 ---
@@ -107,12 +120,13 @@ RingCentral currently publishes five active MCP servers. All implement the [Mode
 | RingEX Meetings | `https://mcp.labs.ringcentral.com/ringex/video` | ⚪ Experimental | 7 |
 | RingEX Admin | `https://mcp.labs.ringcentral.com/ringex/admin` | ⚪ Experimental | 26 |
 | App Connect | `https://unified-crm-extension.labs.ringcentral.com/mcp` | 🟡 Beta | 9 |
+| RingCentral ACE | `https://mcp.ace.ringcentral.com/mcp` | ⚪ Experimental | 5 |
 
 ---
 
 ## Transport & protocol
 
-All servers use **SSE (Server-Sent Events)** transport over HTTPS, which is the recommended transport for remote MCP servers. Clients connect by sending an HTTP `POST` to the server URL with a JSON-RPC 2.0 body.
+The RingEX and App Connect servers use **SSE (Server-Sent Events)** transport over HTTPS. RingCentral ACE uses **Streamable HTTP**. Clients connect by sending an HTTP `POST` to the server URL with a JSON-RPC 2.0 body.
 
 ```bash
 # Discover tools on any server
@@ -126,6 +140,7 @@ curl -X POST https://<server-url> \
 ## Authentication model
 
 - **RingEX Phone / Chat / Admin / Meetings** — no authentication required for tool discovery; most tools require a valid RingCentral session.
+- **RingCentral ACE** — sign in with RingCentral (OAuth). All tools are read-only and limited to the interactions, settings, and plans your ACE permissions allow.
 - **App Connect** — tools marked ⚠️ **REQUIRES CRM CONNECTION** require the user to have authenticated with both RingCentral and a supported CRM platform.
 
 ---
