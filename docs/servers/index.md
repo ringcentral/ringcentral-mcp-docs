@@ -81,29 +81,29 @@ RingCentral currently publishes six active MCP servers. All implement the [Model
     </div>
   </a>
 
-  <a href="app-connect/" class="rc-sol-card">
-    <span class="rc-sol__icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
-    </span>
-    <div class="rc-sol__num">05</div>
-    <div class="rc-sol__title">App Connect</div>
-    <p class="rc-sol__desc">Bridges RingCentral telephony with your connected CRM — contacts, call logging, and more.</p>
-    <span class="rc-sol__link">View server →</span>
-    <div markdown="1" style="display: none;">
-[App Connect](app-connect/)
-    </div>
-  </a>
-
   <a href="ace/" class="rc-sol-card">
     <span class="rc-sol__icon">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></svg>
     </span>
-    <div class="rc-sol__num">06</div>
+    <div class="rc-sol__num">05</div>
     <div class="rc-sol__title">RingCentral ACE</div>
     <p class="rc-sol__desc">Read-only insights from analyzed calls and meetings: QA scores, CSAT, sentiment, trackers, and coaching.</p>
     <span class="rc-sol__link">View server →</span>
     <div markdown="1" style="display: none;">
 [RingCentral ACE](ace/)
+    </div>
+  </a>
+
+  <a href="app-connect/" class="rc-sol-card">
+    <span class="rc-sol__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </span>
+    <div class="rc-sol__num">06</div>
+    <div class="rc-sol__title">App Connect</div>
+    <p class="rc-sol__desc">Bridges RingCentral telephony with your connected CRM — contacts, call logging, and more.</p>
+    <span class="rc-sol__link">View server →</span>
+    <div markdown="1" style="display: none;">
+[App Connect](app-connect/)
     </div>
   </a>
 
@@ -119,8 +119,8 @@ RingCentral currently publishes six active MCP servers. All implement the [Model
 | RingEX Chat | `https://mcp.labs.ringcentral.com/ringex/team-chat` | 🟢 Preview | 8 |
 | RingEX Meetings | `https://mcp.labs.ringcentral.com/ringex/video` | ⚪ Experimental | 7 |
 | RingEX Admin | `https://mcp.labs.ringcentral.com/ringex/admin` | ⚪ Experimental | 26 |
-| App Connect | `https://unified-crm-extension.labs.ringcentral.com/mcp` | 🟡 Beta | 9 |
 | RingCentral ACE | `https://mcp.ace.ringcentral.com/mcp` | ⚪ Experimental | 5 |
+| App Connect | `https://unified-crm-extension.labs.ringcentral.com/mcp` | 🟡 Beta | 9 |
 
 ---
 

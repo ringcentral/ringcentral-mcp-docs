@@ -163,12 +163,12 @@ nav:
       - Overview: servers/ringex-admin.md
       - Setup: servers/ringex-admin-setup.md
       - Tools: tools/ringex-admin.md
-    - App Connect:
-      - Overview: servers/app-connect.md
-      - Setup: servers/app-connect-setup.md
-      - Tools: tools/app-connect.md
     - RingCentral ACE:
       - Overview: servers/ace.md
       - Setup: servers/ace-setup.md
       - Tools: tools/ace.md
+    - App Connect:
+      - Overview: servers/app-connect.md
+      - Setup: servers/app-connect-setup.md
+      - Tools: tools/app-connect.md
   - Support: support.md
